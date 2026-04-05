@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examination System | Register</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="bg-light">
+    <div class="container d-flex justify-content-center align-items-center min-vh-100 py-4">
+        <div class="card auth-card shadow-sm p-4" style="max-width: 480px; width: 100%;">
+            <div class="text-center mb-4">
+                <div class="auth-logo mb-2">📝</div>
+                <h3 class="fw-bold">Create Account</h3>
+                <p class="text-muted small">Register to access the examination system</p>
+            </div>
+
+            <form id="registration-form">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label for="first-name" class="form-label small fw-bold">First Name</label>
+                        <input type="text" class="form-control custom-input" id="first-name" placeholder="First name">
+                        <div class="text-danger small d-none" id="fname-error">Enter a valid first name (3–15 letters)</div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label for="last-name" class="form-label small fw-bold">Last Name</label>
+                        <input type="text" class="form-control custom-input" id="last-name" placeholder="Last name">
+                        <div class="text-danger small d-none" id="lname-error">Enter a valid last name (3–15 letters)</div>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="email-address" class="form-label small fw-bold">Email Address</label>
+                    <input type="email" class="form-control custom-input" id="email-address" placeholder="name@example.com">
+                    <div class="text-danger small d-none" id="email-error">Please enter a valid email address</div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="password" class="form-label small fw-bold">Password</label>
+                    <!-- Step 7: Password visibility toggle -->
+                    <div class="input-group">
+                        <input type="password" class="form-control custom-input" id="password" placeholder="Min. 8 characters">
+                        <button class="btn btn-outline-secondary" type="button" id="toggle-reg-pass" tabindex="-1">👁</button>
+                    </div>
+                    <div class="text-danger small d-none" id="password-error">Password must be at least 8 characters</div>
+                </div>
+
+                <div class="mb-4">
+                    <label for="confirm-password" class="form-label small fw-bold">Confirm Password</label>
+                    <div class="input-group">
+                        <input type="password" class="form-control custom-input" id="confirm-password" placeholder="Repeat password">
+                        <button class="btn btn-outline-secondary" type="button" id="toggle-confirm-pass" tabindex="-1">👁</button>
+                    </div>
+                    <div class="text-danger small d-none" id="repassword-error">Passwords do not match</div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-main w-100">Create Account</button>
+
+                <p class="text-center mt-3 small">
+                    Already have an account? <a href="login.html" class="text-decoration-none">Sign in here</a>
+                </p>
+            </form>
+        </div>
+    </div>
+    <script src="register.js"></script>
+</body>
+</html>

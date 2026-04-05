@@ -1,0 +1,21 @@
+// Abstract
+@import "./abstract/variables";
+@import "./abstract/mixins";
+// Vendors
+// Base
+@import "./Base/reset";
+@import "./Base/Typography";
+// Layout
+@import "./layout/departments";
+@import "./layout/header";
+@import "./layout/question";
+@import "./layout/progress";
+// @import "./layout/mark-section";
+@import "./layout/q-section";
+@import "./layout/_change";
+@import "./layout/result-page";
+// components
+@import "./components/btns"; // Pages
+
+@import "./components/contact-icon";
+// Themes
